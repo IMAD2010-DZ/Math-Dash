@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Math Dash - Presentation</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  body, html { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #12042e; font-family: 'Orbitron', sans-serif; color: #fff; }
+  .slide { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 40px; box-sizing: border-box; opacity: 0; transition: opacity 0.6s ease; pointer-events: none; }
+  .slide.active { opacity: 1; pointer-events: auto; }
+  
+  h1 { font-size: 5vw; font-weight: 900; letter-spacing: 4px; text-shadow: 0 0 20px #29e7ff, 0 0 40px #29e7ff; margin: 0; }
+  h1 span { color: #a3ff12; text-shadow: 0 0 20px #a3ff12, 0 0 40px #a3ff12; }
+  h2 { font-size: 3vw; color: #29e7ff; text-shadow: 0 0 15px #29e7ff; margin-bottom: 30px; letter-spacing: 2px;}
+  p, li { font-size: 1.4vw; line-height: 1.8; color: rgba(255,255,255,0.85); max-width: 800px; letter-spacing: 1px;}
+  ul { text-align: left; list-style: none; padding: 0;}
+  li::before { content: "▶ "; color: #a3ff12; text-shadow: 0 0 10px #a3ff12; }
+  
+  .info-box { background: rgba(255,255,255,0.05); border: 2px solid rgba(41,231,255,0.5); border-radius: 16px; padding: 30px 50px; margin-top: 20px; box-shadow: 0 0 20px rgba(41,231,255,0.2); }
+  .info-box p { margin: 10px 0; font-size: 1.2vw; }
+  .highlight { color: #ffd166; text-shadow: 0 0 10px #ffd166; font-weight: 700; }
+  .github { color: #a3ff12; text-shadow: 0 0 10px #a3ff12; }
+  
+  .nav-hint { position: absolute; bottom: 30px; right: 40px; font-size: 12px; opacity: 0.4; letter-spacing: 2px; }
+  
+  /* Demo Slide Specific */
+  .demo-text { font-size: 2.5vw; color: #ff4d6d; text-shadow: 0 0 20px #ff4d6d; animation: pulse 1.5s infinite; }
+  @keyframes pulse { 0% { opacity: 1; } 50% { opacity: 0.5; } 100% { opacity: 1; } }
+</style>
+</head>
+<body>
+
+<!-- Slide 1: Title -->
+<div class="slide active" id="slide-1">
+  <h1>MATH<span>DASH</span></h1>
+  <p style="font-size: 1.8vw; margin-top: 10px; color: #a3ff12; text-shadow: 0 0 15px #a3ff12;">Jump. Solve. Speed up.</p>
+  <div class="info-box">
+    <p><span class="highlight">Developer:</span> Bacha Imad Eddine</p>
+    <p><span class="highlight">Location:</span> Bouira, Algeria 🇩🇿</p>
+    <p><span class="highlight">GitHub:</span> <span class="github">IMAD2010-DZ</span></p>
+  </div>
+  <div class="nav-hint">PRESS → OR CLICK TO CONTINUE</div>
+</div>
+
+<!-- Slide 2: Concept -->
+<div class="slide" id="slide-2">
+  <h2>THE CONCEPT</h2>
+  <p>A high-octane, Geometry Dash-inspired endless runner that challenges your reflexes and your mind.</p>
+  <br>
+  <p>Instead of just jumping, you must <span class="highlight">solve math problems</span> on the fly.</p>
+  <p style="margin-top: 20px;">✅ Correct answers <span style="color: #a3ff12;">speed up the world</span>.</p>
+  <p>❌ Wrong answers <span style="color: #ff4d6d;">slow you down</span>.</p>
+  <div class="nav-hint">PRESS → OR CLICK TO CONTINUE</div>
+</div>
+
+<!-- Slide 3: Key Features -->
+<div class="slide" id="slide-3">
+  <h2>CORE FEATURES</h2>
+  <ul>
+    <li><b>Dynamic Difficulty:</b> Math problems scale from basic addition to complex multi-term equations as you progress.</li>
+    <li><b>Multiple Mechanics:</b> Transition between Cube (jumping), Ship (flying), and Gravity Flip modes.</li>
+    <li><b>Procedural Generation:</b> Endless, algorithmically generated obstacles, saws, and portals.</li>
+    <li><b>Pure Vanilla JS:</b> Built entirely from scratch using HTML5 Canvas, with custom physics and rendering engines.</li>
+  </ul>
+  <div class="nav-hint">PRESS → OR CLICK TO CONTINUE</div>
+</div>
+
+<!-- Slide 4: Live Demo -->
+<div class="slide" id="slide-4">
+  <h2>LIVE DEMONSTRATION</h2>
+  <p class="demo-text">▶ SHOWING GAMEPLAY IN ACTION ◀</p>
+  <br>
+  <p style="font-size: 1.2vw; opacity: 0.7;">Notice the seamless transitions between portals, the dynamic math panel, and the particle effects.</p>
+  <div class="nav-hint">PRESS → OR CLICK TO CONTINUE</div>
+</div>
+
+<!-- Slide 5: Tech Stack -->
+<div class="slide" id="slide-5">
+  <h2>TECHNICAL ARCHITECTURE</h2>
+  <ul>
+    <li><b>Rendering:</b> Custom HTML5 Canvas 2D Context with DPI scaling and neon glow effects.</li>
+    <li><b>Physics:</b> Hand-coded gravity, collision detection (AABB & Circle), and velocity clamping.</li>
+    <li><b>Audio:</b> Web Audio API for synthesized, retro-style sound effects (no external audio files).</li>
+    <li><b>Performance:</b> Object pooling for particles and optimized culling for off-screen obstacles.</li>
+  </ul>
+  <div class="nav-hint">PRESS → OR CLICK TO CONTINUE</div>
+</div>
+
+<!-- Slide 6: Outro -->
+<div class="slide" id="slide-6">
+  <h1>THANK <span>YOU</span></h1>
+  <p style="font-size: 1.6vw; margin-top: 30px;">Check out the source code and more projects!</p>
+  <div class="info-box">
+    <p style="font-size: 1.5vw;"><span class="github">github.com/IMAD2010-DZ</span></p>
+    <p style="margin-top: 20px;"><span class="highlight">Bacha Imad Eddine</span> • Bouira, Algeria</p>
+  </div>
+  <div class="nav-hint">PRESENTATION COMPLETE</div>
+</div>
+
+<script>
+  let current = 0;
+  const slides = document.querySelectorAll('.slide');
+  function showSlide(n) {
+    slides[current].classList.remove('active');
+    current = (n + slides.length) % slides.length;
+    slides[current].classList.add('active');
+  }
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'Enter') showSlide(current + 1);
+    if (e.key === 'ArrowLeft') showSlide(current - 1);
+  });
+  document.addEventListener('click', () => showSlide(current + 1));
+</script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Math Dash — Jump. Solve. Speed up.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game-container">
+  <canvas id="game"></canvas>
+
+  <!-- HUD -->
+  <div id="hud" class="hidden">
+    <div id="score-box">
+      <div id="score">0</div>
+      <div id="best">BEST 0</div>
+    </div>
+    <div id="speed-box">
+      <span id="speed">1.00×</span>
+      <span id="streak"></span>
+    </div>
+    <button id="mute-btn" title="Sound (M)">🔊</button>
+  </div>
+
+  <!-- Math panel -->
+  <div id="math-panel" class="hidden">
+    <div id="math-timer"><div id="math-timer-fill"></div></div>
+    <div id="math-question">7 + 5 = ?</div>
+    <div id="math-answers">
+      <button class="answer-btn" data-i="0"><span class="key-hint">1</span><span class="ans"></span></button>
+      <button class="answer-btn" data-i="1"><span class="key-hint">2</span><span class="ans"></span></button>
+      <button class="answer-btn" data-i="2"><span class="key-hint">3</span><span class="ans"></span></button>
+    </div>
+    <div id="math-hint">correct = +0.25× speed &nbsp;•&nbsp; wrong = −0.25×</div>
+  </div>
+
+  <div id="flash"></div>
+
+  <!-- Start screen -->
+  <div id="start-screen">
+    <h1 class="title">MATH<span>DASH</span></h1>
+    <p class="tagline">Jump. Solve. Speed up.</p>
+    <div class="how">
+      <div><b>SPACE / CLICK / TAP</b> — jump (hold to fly the ship)</div>
+      <div><b>1 / 2 / 3</b> — answer math problems</div>
+      <div>✅ correct answer → world speeds up <b>+0.25×</b></div>
+      <div>❌ wrong answer → world slows down <b>−0.25×</b></div>
+      <div>🌀 fly through portals: <b class="c-ship">SHIP</b> &amp; <b class="c-grav">REVERSE GRAVITY</b></div>
+    </div>
+    <button id="start-btn">▶&nbsp; START</button>
+    <p id="start-best"></p>
+  </div>
+
+  <!-- Game over screen -->
+  <div id="gameover-screen" class="hidden">
+    <h1 class="title small">CRASHED!</h1>
+    <div id="final-stats">
+      <div class="stat"><span>SCORE</span><b id="final-score">0</b></div>
+      <div class="stat"><span>BEST</span><b id="final-best">0</b></div>
+      <div class="stat"><span>PROBLEMS SOLVED</span><b id="final-solved">0</b></div>
+      <div class="stat"><span>TOP SPEED</span><b id="final-speed">1.00×</b></div>
+    </div>
+    <button id="restart-btn">↻&nbsp; RETRY</button>
+    <p class="dim">or press SPACE</p>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
